@@ -23,7 +23,7 @@ help people have a wonderful leisure experience.
 * Elon Musk
 Elon Musk is one of the most influential tech leaders today. He holds degrees in economics and physics which is something we could all definitely use. His skills as an entrepreneur could be useful whether it be as guidance or as a team member. He is also one of the leaders in autonomous designs, therefore his level of skill in AI could further help with the development of our system.
 
-*Ben Shapiro
+* Ben Shapiro
 Ben became the youngest nationally syndicated columnist at age 17 and is currently a political commentator for the Daily Wire.  He graduated from Harvard Law and is the high reason to why we would want someone as him on our board. In every company there will be a high amount of legal action to confront. Therefore, having someone highly informed on the law would benefit us.
 
 * Katie Bouman
