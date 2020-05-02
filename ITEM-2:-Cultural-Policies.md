@@ -4,5 +4,4 @@ ITEM 2: Cultural Policies
  
 ● B. Motivation: ​What do we love? What do we fear? We love being decisive because it helps us cut through the red tape of the unknown. We also just love helping people get started by having a definite starting point. We fear extreme vagueness or a lack of choice because then it becomes a lot more difficult to come from a place of certainty. 
 
-C. Summary: ​Summarize is 6 words or less your cultural policy (inquisitive, humane, fair, inclusive and open) 
-Decisive
+● C. Inclusion we are Decisive.
