@@ -1,6 +1,6 @@
 # Core Items
 
-Makeup Your Mind hopes to achieve a practice where people will benefit from stressful decision making, We aim to 
+Makeup Your Mind hopes to achieve a practice where people will benefit from decision making, We aim to 
 help people have a wonderful leisure experience.
 
 * AI disciplinary
